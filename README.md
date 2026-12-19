@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Gennadiy Cuvaldin
 
-<!--
-**gerz2011/gerz2011** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Head of Development** · Python · AI & Automation
 
-Here are some ideas to get you started:
+I lead software development teams and build backend services, AI assistants, and Telegram/web automation products.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Focus areas
+- Engineering leadership & system architecture
+- Python backend & async services (FastAPI, MongoDB, Docker)
+- AI agents, LLM integrations & workflow automation
+- Telegram bots & internal tooling
+
+
+
+
+
+
+
+
